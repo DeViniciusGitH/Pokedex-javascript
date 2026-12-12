@@ -26,9 +26,9 @@ Aplicação web interativa que permite pesquisar e visualizar dados de Pokémon 
 
 ## 💻 Como executar localmente
 
-1. Clone o repositório (substitua pelo nome exato do seu repositório):
+1. Clone o repositório:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/DeViniciusGitH/Pokedex-javascript
    ```
 2. Abra o arquivo `index.html` no seu navegador ou inicie com o *Live Server*.
 
